@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const cart = [
+  { name: "Laptop", price: 50000 },
+  { name: "Mouse", price: 500 },
+  { name: "Keyboard", price: 1500 }
+];
+
+const totalAmount = cart.reduce((total, item) => {
+  return total + item.price;
+}, 0);
+
+console.log("Total Cart Amount:", totalAmount);
+    </script>
+</body>
+</html>

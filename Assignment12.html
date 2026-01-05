@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function validateUser(user, callback) {
+    setTimeout(() => {
+        console.log("User validated");
+        callback();
+    }, 1000);
+}
+
+function processPayment(user, callback) {
+    setTimeout(() => {
+        console.log("Payment processed");
+        callback();
+    }, 1000);
+}
+
+function generateInvoice(user, callback) {
+    setTimeout(() => {
+        console.log("Invoice generated");
+        callback();
+    }, 1000);
+}
+
+// Nested callbacks – Callback Hell
+validateUser("John", () => {
+    processPayment("John", () => {
+        generateInvoice("John", () => {
+            console.log("Payment flow complete!");
+        });
+    });
+});
+
+    </script>
+</body>
+</html>

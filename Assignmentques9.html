@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Function Declaration
+        function calculateGST(amount) {
+    return amount * 0.18;
+}
+
+console.log(calculateGST(1000)); 
+
+//Arrow Function
+const calculateGST = (amount) => {
+    return amount * 0.18;
+};
+
+console.log(calculateGST(1000)); // 180
+
+
+//Function Declaration → has its own this
+
+//Arrow Function → does NOT have its own this, it takes this from the surrounding scope
+
+    </script>
+</body>
+</html>

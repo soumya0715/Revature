@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function validateUser(username, password, callback) {
+    // Simulate user check
+    if(username === "admin" && password === "1234") {
+        callback(true);  // user is valid
+    } else {
+        callback(false); // user is invalid
+    }
+}
+validateUser("admin", "1234", function(isValid) {
+    if(isValid) {
+        console.log("Login successful! Redirecting to dashboard...");
+    } else {
+        console.log("Login failed! Please check your username or password.");
+    }
+});
+    </script>
+</body>
+</html>
